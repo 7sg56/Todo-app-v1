@@ -1,0 +1,27 @@
+{
+  "name": "makeshift-todo",
+  "version": "1.0.0",
+  "description": "A minimal To-Do list app using only HTML, CSS, and vanilla JavaScript.   Tasks are stored in your browser's localStorage for persistence.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/7sg56/Todo-app-v1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/7sg56/Todo-app-v1/issues"
+  },
+  "homepage": "https://github.com/7sg56/Todo-app-v1#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
